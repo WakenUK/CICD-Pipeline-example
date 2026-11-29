@@ -5,7 +5,7 @@ namespace Calc.Tests;
 // Unit tests: each one checks a single Calculator method in isolation.
 public class CalculatorTests
 {
-    [Fact] public void Add_TwoNumbers() => Assert.Equal(5, Calculator.Add(2, 3));
+    [Fact] public void Add_TwoNumbers() => Assert.Equal(5, Calculator.Add(3, 3));
     [Fact] public void Add_Negatives() => Assert.Equal(-5, Calculator.Add(-2, -3));
     [Fact] public void Subtract_TwoNumbers() => Assert.Equal(6, Calculator.Subtract(10, 4));
     [Fact] public void Multiply_TwoNumbers() => Assert.Equal(42, Calculator.Multiply(6, 7));
